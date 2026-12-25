@@ -255,13 +255,11 @@
         <p id="welcome-message">👋 Welcome to my portfolio</p>
         <h1>Hello, I'm <span>Bishwa Ghimire</span> <span class="h1-subtitle">– <span id="typed-role"></span></span></h1>
         <p class="tagline">
-          AI & Machine Learning Developer focused on Deep Learning,
-          Computer Vision, and Intelligent Systems.
+          AI and machine learning developer working on computer vision, Nepali text recognition and LLM applications.
         </p>
         <p class="hero-subtext">
-          I build data-driven AI solutions using Python, PyTorch, and modern ML frameworks.
-          My work includes CNN-based Nepali Handwritten Character Recognition
-          with character-wise accuracy analysis.
+          I build with Python and PyTorch. My projects include a Nepali handwritten character recognizer
+          and a chatbot that answers questions from research papers.
         </p>
         <button id="resumeViewBtn" class="resume-btn" aria-label="View Bishwa Ghimire's Resume">
           📄 View Resume
@@ -329,24 +327,9 @@
           </div>
         </div>
         <div class="about-text">
-          <p>
-            I am a BSc. CSIT student at Tribhuvan University with a strong focus
-            on Artificial Intelligence and Machine Learning. My primary interest
-            lies in building intelligent systems that can learn from data,
-            recognize patterns, and make meaningful predictions.
-          </p>
-          <p>
-            I specialize in Python-based ML development using PyTorch,
-            Scikit-Learn, Pandas, and NumPy. My work includes developing
-            Convolutional Neural Network (CNN) models for Nepali
-            Handwritten Character Recognition with detailed character-wise
-            accuracy analysis.
-          </p>
-          <p>
-            I continuously improve my understanding of deep learning,
-            model optimization, data preprocessing pipelines, and
-            real-world AI deployment strategies.
-          </p>
+          <p>I am a BSc. CSIT student at Tribhuvan University. I like working out how models learn and where they fail.</p>
+          <p>Most of my work is in Python, using PyTorch, Scikit-Learn, OpenCV, LangChain and FAISS, on computer vision, Nepali handwriting and document question answering.</p>
+          <p>I am looking for internships and junior roles in software engineering, data science, machine learning and AI, and for research work in AI or robotics.</p>
         </div>
       </div>
     </div>
@@ -357,21 +340,8 @@
     <p class="section-subtitle">Browse My Recent</p>
     <h2 class="section-title" id="projects-heading">AI & ML <span>Projects</span></h2>
     <div class="project-list" id="projectList"></div>
+    <div class="more-projects" id="moreProjects"></div>
   </section>
-
-  <!-- PROJECT MODAL -->
-  <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-content">
-      <button class="close-modal" id="closeModal" aria-label="Close project details">&times;</button>
-      <h3 id="modalTitle" tabindex="-1" aria-label="Project title"></h3>
-      <p id="modalDescription"></p>
-      <p class="modal-tech" id="modalTech"></p>
-      <div class="modal-links">
-        <a id="modalGithub" href="#" target="_blank" rel="noopener noreferrer">🐙 GitHub</a>
-        <a id="modalDemo"   href="#" target="_blank" rel="noopener noreferrer">🚀 Live Demo</a>
-      </div>
-    </div>
-  </div>
 
   <!-- RESUME MODAL -->
 <div class="resume-modal" id="resumeModal" role="dialog" aria-modal="true" aria-label="Resume viewer">
@@ -519,16 +489,27 @@
       <h2 class="section-title" id="research-heading">AI <span>Research</span></h2>
     </div>
     <div class="research-content">
-      <p>
-        Currently working on <strong>Nepali Handwritten Character Recognition</strong>
-        using Convolutional Neural Networks (CNNs). The research focuses on
-        character-wise accuracy analysis across 58 classes and performance
-        optimization through dataset refinement and architectural tuning.
-      </p>
-      <p>
-        I am particularly interested in Computer Vision, model generalization,
-        and building AI systems that can adapt to real-world variability.
-      </p>
+      <p><strong>Handwritten Nepali word recognition</strong> (ongoing, self-directed)</p>
+      <p>Devanagari joins consonants into conjuncts and attaches vowel signs above, below and beside them. A single visual unit such as क्ष is stored as three Unicode code points, or nine UTF-8 bytes, which makes mapping images to text difficult.</p>
+      <p>I am designing an encoder-decoder model for this problem. A shifted-window Transformer encoder extracts hierarchical visual features using local self-attention, and a byte-level Transformer decoder generates the text autoregressively. Working with bytes avoids a fixed character vocabulary. The dataset has 4,358 cropped handwritten word images.</p>
+
+      <h3>Questions I am studying</h3>
+      <ul class="research-questions">
+        <li>Can byte-level decoding handle rare conjuncts better than character-level decoding?</li>
+        <li>How much do pretraining and data augmentation help on a small, low-resource dataset?</li>
+        <li>Which compound characters cause the most recognition errors, and why?</li>
+      </ul>
+
+      <h3>Broader interests</h3>
+      <p>Representation learning, computer vision, natural language processing for low-resource languages, reinforcement learning and embodied AI for robotics.</p>
+
+      <h3>Other research interests</h3>
+      <ul class="research-questions">
+        <li><strong>Reinforcement learning:</strong> how agents learn policies through interaction, with a focus on sample efficiency, exploration, reward design and sim-to-real transfer.</li>
+        <li><strong>Vision for autonomous systems:</strong> object detection, semantic segmentation, depth estimation and tracking for robots and self-driving platforms.</li>
+        <li><strong>Embodied AI:</strong> connecting perception, planning and control, including vision-language-action models that turn what a robot sees and is told into movement.</li>
+        <li><strong>Language and representation:</strong> natural language processing for low-resource languages and self-supervised representation learning.</li>
+      </ul>
     </div>
   </section>
 
@@ -722,7 +703,7 @@
           headers: { 'Accept': 'application/json' }
         });
         if (response.ok) {
-          showToast("✅ Message sent successfully!", "success");
+          showToast("Message sent successfully!", "success");
           // GA4 event
           gtag('event', 'contact_form_submit', {
             event_category: 'contact',
@@ -730,10 +711,10 @@
           });
           form.reset();
         } else {
-          showToast("❌ Something went wrong. Try again.", "error");
+          showToast("Something went wrong. Try again.", "error");
         }
       } catch (error) {
-        showToast("❌ Network error. Try again.", "error");
+        showToast("Network error. Try again.", "error");
       }
 
       button.disabled = false;
