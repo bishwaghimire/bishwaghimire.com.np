@@ -6,7 +6,7 @@
     "short": "RAG chatbot for technical documents (in progress)",
     "description": "A retrieval-augmented chatbot for PDF research papers. I split 20 papers into 1,987 searchable chunks with FAISS and use Llama 3 to answer questions. I am now testing chunking and reranking to improve retrieval.",
     "tech": "Python, LangChain, FAISS, Llama 3, FastAPI",
-    "image": "assets/projects/docqa.png",
+    "image": "assets/projects/docqa.webp",
     "github": "",
     "demo": ""
   },
@@ -17,7 +17,7 @@
     "short": "CNN-based Nepali OCR",
     "description": "A convolutional neural network that recognizes 58 classes of handwritten Nepali characters. I built the preprocessing and training steps in PyTorch and analyzed accuracy character by character.",
     "tech": "Python, PyTorch, NumPy, Matplotlib",
-    "image": "assets/projects/nhcr.png",
+    "image": "assets/projects/nhcr.webp",
     "github": "https://github.com/bishwaghimire/nepali-handwritten-character-recognition-CNNs",
     "demo": "https://github.com/bishwaghimire/nepali-handwritten-character-recognition-CNNs#"
   },
@@ -28,7 +28,7 @@
     "short": "Research in progress",
     "description": "Research on reading whole handwritten Nepali words, with a focus on compound characters. The design pairs a shifted-window Transformer encoder with a byte-level decoder, using 4,358 cropped word images.",
     "tech": "Python, Transformers",
-    "image": "assets/projects/nhwr.png",
+    "image": "assets/projects/nhwr.webp",
     "github": "",
     "demo": ""
   },
@@ -39,7 +39,7 @@
     "short": "Computer vision for public safety",
     "description": "Computer vision modules that use YOLO to detect objects for public safety monitoring.",
     "tech": "Python, YOLO",
-    "image": "assets/projects/safevision.png",
+    "image": "assets/projects/safevision.webp",
     "github": "",
     "demo": ""
   },
@@ -50,7 +50,7 @@
     "short": "Real-time attendance from a webcam",
     "description": "A classroom attendance system that identifies students from a live webcam feed. It covers dataset creation, face encoding and real-time recognition.",
     "tech": "Python, OpenCV, face_recognition, dlib, NumPy",
-    "image": "assets/projects/afras.png",
+    "image": "assets/projects/afras.webp",
     "github": "https://github.com/bishwaghimire/ai-face-recognition-attendance-system-using-python-and-cv",
     "demo": ""
   },
@@ -61,7 +61,7 @@
     "short": "TF-IDF and Logistic Regression",
     "description": "A text classifier for news headlines using text preprocessing, TF-IDF features and Logistic Regression.",
     "tech": "Python, Scikit-Learn, TF-IDF",
-    "image": "assets/projects/fnd.png",
+    "image": "assets/projects/fnd.webp",
     "github": "https://github.com/bishwaghimire/fake-news-detection",
     "demo": ""
   },
